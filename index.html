@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Roles She Had to Play</title>
+  <link r([gaytjr76g.github.io](https://gaytjr76g.github.io/R_O_L_E/)) href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f6f0e8;
+      --ink: #15110d;
+      --muted: #70695f;
+      --line: rgba(120, 113, 108, 0.35);
+      --dark: #12100e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background:
+        linear-gradient(115deg, rgba(255,255,255,0.32), transparent 34%),
+        radial-gradient(circle at 18% 12%, rgba(120, 92, 64, 0.12), transparent 28%),
+        radial-gradient(circle at 82% 78%, rgba(95, 73, 55, 0.10), transparent 30%),
+        var(--paper);
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      opacity: 0.11;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%2378716c' stroke-width='1.1' opacity='0.82'%3E%3Cpath d='M90 24 C106 44 106 64 90 84 C74 64 74 44 90 24Z'/%3E%3Cpath d='M90 156 C74 136 74 116 90 96 C106 116 106 136 90 156Z'/%3E%3Cpath d='M24 90 C44 74 64 74 84 90 C64 106 44 106 24 90Z'/%3E%3Cpath d='M156 90 C136 106 116 106 96 90 C116 74 136 74 156 90Z'/%3E%3Ccircle cx='90' cy='90' r='10'/%3E%3Cpath d='M36 36 Q90 58 144 36 M36 144 Q90 122 144 144 M36 36 Q58 90 36 144 M144 36 Q122 90 144 144' opacity='0.55'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 180px 180px;
+    }
+
+    .vignette {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.45;
+      background:
+        radial-gradient(circle at center, transparent 42%, rgba(92, 68, 44, 0.08) 100%),
+        linear-gradient(to bottom, rgba(255,255,255,0.16), transparent 18%, transparent 82%, rgba(95, 72, 48, 0.08));
+    }
+
+    .wrap {
+      width: min(100% - 80px, 1120px);
+      margin: 0 auto;
+    }
+
+    .wrap-wide {
+      width: min(100% - 80px, 1240px);
+      margin: 0 auto;
+    }
+
+    .type-large {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 56px;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+    }
+
+    .type-mid {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 30px;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      font-weight: 600;
+    }
+
+    .type-small {
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 20px;
+      line-height: 1.62;
+      letter-spacing: 0.005em;
+      font-weight: 400;
+    }
+
+    .hero {
+      position: relative;
+      padding: 80px 0 32px;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 88px;
+      height: 88px;
+      pointer-events: none;
+      opacity: 0.7;
+    }
+
+    .hero::before {
+      right: 48px;
+      top: 64px;
+      border-top: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      border-radius: 0 28px 0 0;
+    }
+
+    .hero::after {
+      left: 32px;
+      bottom: 24px;
+      border-left: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      border-radius: 0 0 0 28px;
+    }
+
+    h1, h2, h3, p {
+      margin: 0;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    .subtitle {
+      margin-top: 20px;
+    }
+
+    .poem {
+      margin-top: 40px;
+      max-width: 980px;
+      text-align: justify;
+      font-style: italic;
+      color: var(--ink);
+    }
+
+    .poem p + p,
+    .poem-list {
+      margin-top: 24px;
+    }
+
+    .poem-list p + p {
+      margin-top: 4px;
+    }
+
+    .section {
+      position: relative;
+      padding: 32px 0;
+      overflow: hidden;
+    }
+
+    .section::before,
+    .section::after {
+      content: "";
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      pointer-events: none;
+      opacity: 0.65;
+    }
+
+    .section::before {
+      left: 32px;
+      top: 32px;
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+      border-radius: 14px 0 0 0;
+    }
+
+    .section::after {
+      right: 32px;
+      bottom: 32px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      border-radius: 0 0 14px 0;
+    }
+
+    .section-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .label-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+      color: var(--muted);
+    }
+
+    .label-row::after {
+      content: "";
+      width: 64px;
+      height: 1px;
+      background: rgba(120, 113, 108, 0.35);
+    }
+
+    .content {
+      max-width: 980px;
+      color: #5c554d;
+      text-align: justify;
+    }
+
+    .content p + p {
+      margin-top: 16px;
+    }
+
+    .section-title {
+      margin-bottom: 24px;
+    }
+
+    .citation-small {
+      margin-top: 24px;
+      text-align: right;
+      color: rgba(112, 105, 95, 0.75);
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .dark-section {
+      background: var(--dark);
+      color: #fff;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .dark-section::before,
+    .dark-section::after {
+      border-color: rgba(255,255,255,0.18);
+    }
+
+    .dark-section .content {
+      color: rgba(255,255,255,0.72);
+    }
+
+    .dark-section .label-row {
+      color: rgba(255,255,255,0.55);
+    }
+
+    .dark-section .label-row::after {
+      background: rgba(255,255,255,0.2);
+    }
+
+    .trailer-box {
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      border-radius: 19px;
+      border: 1px solid rgba(255,255,255,0.15);
+      background: #000;
+    }
+
+    video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .agenda {
+      padding: 40px 0 8px;
+    }
+
+    .film-day {
+      border-top: 1px solid var(--line);
+      padding: 32px 0;
+    }
+
+    .film-day:last-child {
+      padding-bottom: 0;
+    }
+
+    .film-grid {
+      display: grid;
+      grid-template-columns: 0.78fr 0.82fr 1.15fr;
+      gap: 28px;
+    }
+
+    .role {
+      margin-top: 24px;
+      color: #5c554d;
+      text-align: justify;
+    }
+
+    .role p + p {
+      margin-top: 12px;
+    }
+
+    .poster-wrap {
+      max-width: 310px;
+    }
+
+    .poster-meta {
+      margin-bottom: 12px;
+      color: #5c554d;
+      text-align: justify;
+    }
+
+    .poster {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      border-radius: 21px;
+      border: 1px solid var(--line);
+      background: #111;
+      box-shadow: 0 18px 36px rgba(21, 17, 13, 0.08);
+    }
+
+    .poster img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.9;
+    }
+
+    .poster::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.06), rgba(0,0,0,0.12) 48%, rgba(0,0,0,0.78));
+    }
+
+    .poster::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      opacity: 0.10;
+      background:
+        repeating-linear-gradient(90deg, transparent 0px, transparent 16px, rgba(255,255,255,0.08) 17px),
+        repeating-linear-gradient(0deg, transparent 0px, transparent 22px, rgba(255,255,255,0.04) 23px);
+    }
+
+    .poster-corner-a,
+    .poster-corner-b {
+      position: absolute;
+      z-index: 3;
+      width: 48px;
+      height: 48px;
+      pointer-events: none;
+      opacity: 0.8;
+    }
+
+    .poster-corner-a {
+      left: 20px;
+      top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.25);
+      border-left: 1px solid rgba(255,255,255,0.25);
+      border-radius: 18px 0 0 0;
+    }
+
+    .poster-corner-b {
+      right: 20px;
+      bottom: 20px;
+      border-right: 1px solid rgba(255,255,255,0.25);
+      border-bottom: 1px solid rgba(255,255,255,0.25);
+      border-radius: 0 0 18px 0;
+    }
+
+    .poster-title {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 24px;
+      z-index: 4;
+      color: #fff;
+      font-style: italic;
+      text-shadow: 0 3px 12px rgba(0,0,0,0.6);
+    }
+
+    .film-right {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      text-align: justify;
+      color: #5c554d;
+    }
+
+    .film-text p + p {
+      margin-top: 16px;
+    }
+
+    .screening {
+      display: flex;
+      gap: 14px;
+      color: #2f2b27;
+    }
+
+    .calendar-icon {
+      width: 20px;
+      height: 20px;
+      margin-top: 8px;
+      flex: 0 0 auto;
+    }
+
+    .event-box {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255,255,255,0.35);
+      box-shadow: 0 10px 24px rgba(21, 17, 13, 0.04);
+    }
+
+    .event-box p + p {
+      margin-top: 8px;
+    }
+
+    footer {
+      padding: 32px 0;
+      color: var(--muted);
+    }
+
+    footer .wrap {
+      border-top: 1px solid var(--line);
+      padding-top: 24px;
+    }
+
+    @media (max-width: 1000px) {
+      .wrap, .wrap-wide {
+        width: min(100% - 40px, 760px);
+      }
+
+      .nowrap {
+        white-space: normal;
+      }
+
+      .film-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .poster-wrap {
+        max-width: 420px;
+      }
+
+      .type-large {
+        font-size: 46px;
+      }
+
+      .type-mid {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="vignette"></div>
+
+  <main>
+    <section class="hero wrap">
+      <h1 class="type-large nowrap">The Roles She Had to Play</h1>
+      <div class="subtitle type-mid">
+        <p class="nowrap">Split Selves: Women Between Worlds</p>
+        <p class="nowrap">Five films. Five historical moments. Countless fractured selves.</p>
+      </div>
+
+      <div class="poem type-small">
+        <p>How many roles must a woman play before she is truly seen?</p>
+        <div class="poem-list">
+          <p>Mother</p>
+          <p>Wife</p>
+          <p>Working woman</p>
+          <p>Immigrant</p>
+          <p>Patient</p>
+          <p>Subject of desire…</p>
+        </div>
+        <div class="poem-list" style="color:#5c554d;">
+          <p>These labels and roles run through every woman’s life in various combinations.</p>
+          <p>Some accompany them and coexist with them.</p>
+          <p>Others, however, constantly drain them, even gradually supplanting their true selves.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner wrap">
+        <div class="label-row type-small"><p>Curatorial Statement</p></div>
+        <div class="content type-small">
+          <p>A transnational film festival exploring how women are shaped, fragmented and reimagined across Chinese, Hollywood and Chinese American cinema.</p>
+          <p>The Roles She Had to Play is a film festival centred on intersectional female struggles and self-alienation. Through five films from Chinese, Hollywood and Chinese American cinema, the festival revisits how women are shaped, divided, named and reinterpreted within social structures across different historical moments.</p>
+          <p>From the impoverished mother in 1930s Shanghai, to the professional woman entering the American legal system; from the anxieties surrounding the modern female body in contemporary China, to immigrant women fragmented across multiple identities; and finally to women positioned within male-centred historical narratives — these films are not only about female oppression.</p>
+          <p>They ask a deeper question: when women are constantly required to become someone else, how can they continue becoming themselves?</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner wrap">
+        <div class="label-row type-small"><p>Core Concept</p></div>
+        <h2 class="section-title type-mid nowrap">Intersectionality</h2>
+        <div class="content type-small">
+          <p>Based on the concept of intersectionality proposed by Collins and Bilge, this festival explores how women are simultaneously shaped by multiple social structures.</p>
+          <p>Female struggles are never produced by gender alone. Class, family, labour, illness, marriage, race, migration, morality and cultural expectations often overlap with one another, influencing how women understand themselves, perform social roles and negotiate survival.</p>
+          <p>Women across different nations and historical periods may face different forms of pressure. But they were all once told: they had to first assume a certain role before they were allowed to simply be themselves.</p>
+          <p class="citation-small">Collins, P. H., &amp; Bilge, S. (2020). <em>Intersectionality</em>. John Wiley &amp; Sons.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section">
+      <div class="section-inner wrap">
+        <div class="label-row type-small"><p>Festival Trailer</p></div>
+        <h2 class="section-title type-large nowrap">Split Selves on Screen</h2>
+        <div class="trailer-box">
+          <video src="assets/festival-trailer.mp4" controls preload="metadata">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="agenda wrap-wide">
+      <h2 class="type-large nowrap" style="margin-bottom:32px;">Agenda and Film</h2>
+
+      <article class="film-day">
+        <div class="film-grid">
+          <div>
+            <div class="type-mid">
+              <p>Day 1</p>
+              <p>Women and Urban Survival</p>
+            </div>
+            <div class="role type-small">
+              <p>Role Focus</p>
+              <p>The Mother / The Fallen Woman</p>
+            </div>
+          </div>
+          <div class="poster-wrap">
+            <div class="poster-meta type-small">
+              <p><em>The Goddess (1934)</em></p>
+              <p>Wu Yonggang / China</p>
+            </div>
+            <div class="poster">
+              <img src="assets/goddess.jpg" alt="The Goddess poster">
+              <div class="poster-corner-a"></div><div class="poster-corner-b"></div>
+              <p class="poster-title type-mid">The Goddess</p>
+            </div>
+          </div>
+          <div class="film-right type-small">
+            <div class="film-text">
+              <p>Set in 1930s Shanghai, The Goddess follows a poor woman who turns to sex work in order to support her son’s education. Trapped between motherhood, poverty, urban modernity and moral stigma, she struggles to protect both her child and her remaining dignity.</p>
+              <p>The film is not only an important work in early Chinese cinema, but also a powerful representation of women’s intersectional struggles within modern urban society. Here, the female body becomes both a tool for survival and a site upon which social pressure is imposed.</p>
+            </div>
+            <div class="screening">
+              <svg class="calendar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
+              <div><p>14 June 2026 ｜19:00</p><p style="color:#70695f;">The 444 Cinema, Hall 1</p></div>
+            </div>
+            <div class="event-box"><p style="color:#70695f;">Post-Screening Discussion</p><p>Motherhood, Poverty and Female Survival in Early Chinese Cinema</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="film-day">
+        <div class="film-grid">
+          <div><div class="type-mid"><p>Day 2</p><p>Entering the Institution</p></div><div class="role type-small"><p>Role Focus</p><p>The Professional / The Wife / The Mother</p></div></div>
+          <div class="poster-wrap"><div class="poster-meta type-small"><p><em>On the Basis of Sex (2018)</em></p><p>Mimi Leder / United States</p></div><div class="poster"><img src="assets/on-the-basis-of-sex.jpg" alt="On the Basis of Sex poster"><div class="poster-corner-a"></div><div class="poster-corner-b"></div><p class="poster-title type-mid">On the Basis of Sex</p></div></div>
+          <div class="film-right type-small"><div class="film-text"><p>On the Basis of Sex follows Ruth Bader Ginsburg as she attempts to establish herself within the American legal system. However, even after entering institutional spaces supposedly built upon logic and justice, she is still repeatedly forced to prove whether women deserve to be recognised as rational subjects.</p><p>The film is not simply about women entering public spaces. It also examines how institutions continue shaping female identity through gender expectations. Professional achievement alone does not eliminate sexism, while the roles of wife, mother and professional continue to pull women in different directions.</p></div><div class="screening"><svg class="calendar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg><div><p>15 June 2026 ｜18:30</p><p style="color:#70695f;">The 444 Cinema, Hall 1</p></div></div><div class="event-box"><p style="color:#70695f;">Audience Reflection Wall</p><p>What does society still expect women to prove?</p></div></div>
+        </div>
+      </article>
+
+      <article class="film-day">
+        <div class="film-grid">
+          <div><div class="type-mid"><p>Day 3</p><p>The Modern Female Body</p></div><div class="role type-small"><p>Role Focus</p><p>The Independent Woman / The Patient / The Desiring Body</p></div></div>
+          <div class="poster-wrap"><div class="poster-meta type-small"><p><em>Send Me to the Clouds (2019)</em></p><p>Teng Congcong / China</p></div><div class="poster"><img src="assets/send-me-to-the-clouds.jpg" alt="Send Me to the Clouds poster"><div class="poster-corner-a"></div><div class="poster-corner-b"></div><p class="poster-title type-mid">Send Me to the Clouds</p></div></div>
+          <div class="film-right type-small"><div class="film-text"><p>Sheng Nan is independent, educated and self-aware. She appears to possess everything associated with the image of the modern woman: employment, intelligence and personal freedom. Yet illness, financial pressure, family responsibility, emotional relationships and bodily anxiety constantly pull her back into reality.</p><p>Rather than presenting female independence as a perfect liberation narrative, Send Me to the Clouds asks why choice itself can remain difficult even after women seemingly gain freedom.</p></div><div class="screening"><svg class="calendar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg><div><p>16 June 2026 ｜18:30</p><p style="color:#70695f;">The 444 Cinema, Hall 2</p></div></div><div class="event-box"><p style="color:#70695f;">Open Conversation</p><p>Desire, Illness and Emotional Labour in Contemporary Chinese Womanhood</p></div></div>
+        </div>
+      </article>
+
+      <article class="film-day">
+        <div class="film-grid">
+          <div><div class="type-mid"><p>Day 4</p><p>Fragmented Selves Across Worlds</p></div><div class="role type-small"><p>Role Focus</p><p>The Immigrant Mother / The Failed Self / The Multiverse Woman</p></div></div>
+          <div class="poster-wrap"><div class="poster-meta type-small"><p><em>Everything Everywhere All at Once (2022)</em></p><p>Daniel Kwan & Daniel Scheinert / United States</p></div><div class="poster"><img src="assets/everything-everywhere.jpg" alt="Everything Everywhere All at Once poster"><div class="poster-corner-a"></div><div class="poster-corner-b"></div><p class="poster-title type-mid">Everything Everywhere</p></div></div>
+          <div class="film-right type-small"><div class="film-text"><p>Evelyn is a Chinese American immigrant woman living in the United States. She runs a laundromat with her husband, struggles with a collapsing marriage, cares for her ageing father and experiences increasing tension with her daughter, all while dealing with overwhelming tax problems. During a visit to the tax office, she suddenly discovers the ability to connect with countless alternate versions of herself: a martial arts star, a chef, a singer, a failure, a mother and a hero. Each universe reflects another possible version of the life she could have lived.</p><p>In this film, the multiverse is more than a science fiction device. It becomes a visualisation of Evelyn’s fragmented self, torn apart by motherhood, migration, labour, marriage and intergenerational expectations.</p></div><div class="screening"><svg class="calendar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg><div><p>17 June 2026 ｜19:00</p><p style="color:#70695f;">The 444 Cinema, Hall 1</p></div></div><div class="event-box"><p style="color:#70695f;">Late Night Conversation</p><p>Migration, Identity and the Pressure of Becoming Everything at Once</p></div></div>
+        </div>
+      </article>
+
+      <article class="film-day">
+        <div class="film-grid">
+          <div><div class="type-mid"><p>Day 5 — Special Closing Screening</p><p>Re-reading Masculine Historical Narratives</p></div><div class="role type-small"><p>Role Focus</p><p>The Wife / The Lover / The Silenced Woman</p></div></div>
+          <div class="poster-wrap"><div class="poster-meta type-small"><p><em>Oppenheimer (2023)</em></p><p>Christopher Nolan / United States</p></div><div class="poster"><img src="assets/oppenheimer.jpg" alt="Oppenheimer poster"><div class="poster-corner-a"></div><div class="poster-corner-b"></div><p class="poster-title type-mid">Oppenheimer</p></div></div>
+          <div class="film-right type-small"><div class="film-text"><p>Oppenheimer tells the story of J. Robert Oppenheimer, often referred to as the father of the atomic bomb, focusing on his role in the Manhattan Project and his struggles with scientific achievement, political persecution, moral conflict and wartime responsibility.</p><p>The film is not explicitly about women. Precisely because of this, it becomes one of the festival’s most important closing screenings. Through narratives of male genius, national history and wartime ethics, female characters are frequently positioned as wives, lovers, emotional outlets, moral mirrors or political risks. They are not entirely absent. Yet their presence often serves the construction of male subjectivity. This special screening invites audiences to reconsider a critical question: when mainstream history is written through male-centred narratives, where do women exist within those stories?</p></div><div class="screening"><svg class="calendar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg><div><p>18 June 2026 ｜18:30</p><p style="color:#70695f;">The 444 Cinema, Grand Hall</p></div></div><div class="event-box"><p style="color:#70695f;">Closing Reflection & Audience Discussion</p><p>Where Do Women Exist in Historical Epics?</p></div></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-inner wrap">
+        <div class="label-row type-small"><p>Festival Information</p></div>
+        <div class="content type-small">
+          <p>14 June – 18 June 2026 / The 444 Cinema, Nanning</p>
+          <p>Special Events</p>
+          <p>Post-screening discussion</p>
+          <p>Audience reflection wall</p>
+          <p>Late-night special screening and open discussion for Oppenheimer</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner wrap">
+        <h2 class="section-title type-mid nowrap">Audience Invitation</h2>
+        <div class="content type-small">
+          <p>We warmly invite university students and young adult viewers interested in gender, identity, women’s experiences, and cross-cultural cinema. The festival is especially suitable for Film Studies students, feminist film audiences, Chinese and Hollywood cinema enthusiasts, and anyone who wants to reflect on how women move between different social roles.</p>
+          <p>We invite audiences not only to watch these women, but also to reconsider the social roles through which women continue to be seen, judged and remembered.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section">
+      <div class="section-inner wrap">
+        <h2 class="section-title type-mid nowrap">What We Want to Say</h2>
+        <div class="content type-small">
+          <p>This festival does not attempt to provide a single correct answer to what it means to become a woman. Not all women must be fearless. Not all women are able to escape social structures. Not everyone must become a perfectly liberated female figure.</p>
+          <p>Some resist. Some compromise. Some simply try their best to survive. And none of these realities make them failures.</p>
+          <p>From China to the United States, from the 1930s to the present day, female struggles have never fully disappeared. What changes over time is the way women continue to be fragmented.</p>
+          <p>Therefore, this festival not only invites audiences to compare female experiences across different nations and historical periods, but also encourages viewers to reconsider how women are socially constructed and how they attempt to understand themselves within these fractures.</p>
+          <p>Because sometimes, seeing the problem itself is already part of change.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <p class="type-mid" style="color:var(--ink); margin-bottom:16px;">Academic Disclaimer</p>
+        <p class="type-small" style="text-align:justify;">This website is a student film festival project created for academic purposes only as part of the module Hollywood and Chinese Cinema. All referenced films, posters and promotional materials remain the property of their respective copyright holders.</p>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
